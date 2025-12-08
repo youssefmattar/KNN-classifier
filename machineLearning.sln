@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "advancedKnnOneThread", "advancedKnnOneThread\advancedKnnOneThread.vcxproj", "{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Debug|x64.ActiveCfg = Debug|x64
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Debug|x64.Build.0 = Debug|x64
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Debug|x86.ActiveCfg = Debug|Win32
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Debug|x86.Build.0 = Debug|Win32
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Release|x64.ActiveCfg = Release|x64
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Release|x64.Build.0 = Release|x64
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Release|x86.ActiveCfg = Release|Win32
+		{04AEA7DE-5693-4ECC-8FA7-8057EEE79355}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBBA8116-4755-4463-B808-8BDD55EA3571}
+	EndGlobalSection
+EndGlobal
